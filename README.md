@@ -1,3 +1,5 @@
+Alunos: Ygor Mateus Silva Santos; Anna Julia Lourenço
+
 # Controle Inteligente de Semáforos com DQN
 
 ## Sobre o projeto
